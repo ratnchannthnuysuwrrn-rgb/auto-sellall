@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "autosellall",
+	"version": "${version}",
+	"name": "Auto SellAll",
+	"description": "Runs /sellall automatically when your inventory is full.",
+	"authors": [],
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.autosell.AutoSellAllClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
